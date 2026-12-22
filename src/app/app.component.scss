@@ -27,7 +27,14 @@
     }
 
     .icon-count {
+        display: flex;
+        align-items: center;
+        flex-wrap: wrap;
         margin: 15px 0;
+
+        button {
+            margin-left: 24px;
+        }
         
         .ias-icon-count {
             font-size: 20px;
@@ -130,6 +137,12 @@
     }
 }
 
+.btn-default.sm {
+    font-size: 0.8rem;
+    padding: 0.25em 0.5em;
+    margin-left: 10px !important;
+}
+
 ::ng-deep .modal-body {
     .modal-body-subtitle {
         font-size: large;
@@ -145,4 +158,48 @@
             overflow: auto;
         }
     }
+}
+
+.flex-h {
+	display: flex;
+	align-items: center;
+
+	&.spaceBetween {
+		justify-content: space-between;
+	}
+	&.spaceAround {
+		justify-content: space-around;
+	}
+	&.center {
+		justify-content: center;
+	}
+	&.baseline {
+		align-items: baseline;
+	}
+	&.wrap {
+		flex-wrap: wrap;
+	}
+	&.start {
+		align-items: flex-start;
+	}
+	&.end {
+		align-items: flex-end;
+	}
+	&.gap-1vw {
+		gap: 1vw;
+	}
+}
+
+.flex-v {
+	display: flex;
+	flex-direction: column;
+	&.start {
+		align-items: flex-start;
+	}
+	&.gap-1vh {
+		gap: 1vh;
+	}
+	&.center {
+		align-items: center;
+	}
 }

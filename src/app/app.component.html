@@ -29,7 +29,29 @@
                 [ngClass]="{'ias-icon-color-blue': showDetailedList}"></i>
         </button>
     </div>
-    <div class="icon-count">Number of icons: <span class="ias-icon-count">   {{iconInfoList.value.length}}</span></div>
+    <div class="icon-count">
+        <div>Icons: <span class="ias-icon-count">{{iconInfoList.value.length}}</span></div>
+        <div class="flex-h nowrap" style="margin-left: 20px;">
+            <button type="button" class="btn iam-btn btn-default sm" (click)="searchFormControl.setValue('product icon')">
+                Product icons
+            </button>
+            <button type="button" class="btn iam-btn btn-default sm" (click)="searchFormControl.setValue('user')">
+                User icons
+            </button>
+            <button type="button" class="btn iam-btn btn-default sm" (click)="searchFormControl.setValue('server')">
+                Server icons
+            </button>
+            <button type="button" class="btn iam-btn btn-default sm" (click)="searchFormControl.setValue('service')">
+                Services icons
+            </button>
+            <button type="button" class="btn iam-btn btn-default sm" (click)="searchFormControl.setValue('identity')">
+                Identity icons
+            </button>
+            <button type="button" class="btn iam-btn btn-default sm" (click)="searchFormControl.setValue('Advanced Authentication method')">
+                AA method icons
+            </button>
+        </div>
+    </div>
     <app-detailed-list *ngIf="showDetailedList" [iconInfoList$]="iconInfoList"></app-detailed-list>
     <app-tiled-list *ngIf="!showDetailedList" [iconInfoList$]="iconInfoList"></app-tiled-list>
 </div>

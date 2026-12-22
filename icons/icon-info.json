@@ -537,7 +537,7 @@
     },
     "phone_voice": {
         "uses": "",
-        "notes": "AA, Advanced Authorization method, Voice OTP"
+        "notes": "AA, Advanced Authentication method, Voice OTP"
     },
     "notify_thick": {
         "uses": "",
@@ -605,15 +605,15 @@
     },
     "fingerprint_thin": {
         "uses": "",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "fingerprint_2": {
         "uses": "application, secure, security, fingerprint, apps",
-        "notes": "Used to represent Advanced Authorization and it's console and clients."
+        "notes": "AA, Advanced Authentication method"
     },
     "card_thin": {
         "uses": "",
-        "notes": ""
+        "notes": "AA, Advanced Authentication method"
     },
     "home_thick": {
         "uses": "",
@@ -917,7 +917,7 @@
     },
     "password_thin": {
         "uses": "credentials, password, enter",
-        "notes": "AA, Advanced Authorization method, Password Management product icon"
+        "notes": "AA, Advanced Authentication method, Password Management product icon"
     },
     "password_thick": {
         "uses": "credentials, password, enter",
@@ -1089,15 +1089,15 @@
     },
     "swisscom_mobile_id": {
         "uses": "",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "bankid": {
         "uses": "advanced auth, method",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "security_questions": {
         "uses": "advanced auth, method",
-        "notes": "set new password, AA, Advanced Authorization method"
+        "notes": "set new password, AA, Advanced Authentication method"
     },
     "secure_identity": {
         "uses": "secure identity, secure user",
@@ -1133,35 +1133,35 @@
     },
     "pki_public_key": {
         "uses": "user, public, key",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "facial_recognition": {
         "uses": "user, target, advanced auth, method",
-        "notes": "Advanced Authorization method"
+        "notes": "Advanced Authentication method"
     },
     "bluetooth": {
         "uses": "advanced auth, method",
-        "notes": "Advanced Authorization method"
+        "notes": "Advanced Authentication method"
     },
     "bluetooth_esec": {
         "uses": "enhanced, security, method",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "usb": {
         "uses": "FIDO, FIDO2, U2F",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "card_chip": {
         "uses": "microchip card",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "password_ldap": {
         "uses": "lightweight, directory, access, protocol",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "password_emergency": {
         "uses": "",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "password_OTP": {
         "uses": "password, one-time, single use",
@@ -1169,7 +1169,7 @@
     },
     "password_OTP_voice": {
         "uses": "password, one-time, single use, voice",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "password_TOTP": {
         "uses": "password, time, time-based, one-time, single use",
@@ -1301,7 +1301,7 @@
     },
     "secure_web": {
         "uses": "web, globe, world, lock, global",
-        "notes": "AA, Advanced Authorization method, Secure Web Auth"
+        "notes": "AA, Advanced Authentication method, Secure Web Auth"
     },
     "dir_NDSPKI_trusted_root_object": {
         "uses": "edirectory",
@@ -1546,7 +1546,7 @@
     },
     "phone_message": {
         "uses": "sms, text",
-        "notes": "AA, Advanced Authorization method, SMS OTP"
+        "notes": "AA, Advanced Authentication method, SMS OTP"
     },
     "edit_small": {
         "uses": "",
@@ -1602,7 +1602,7 @@
     },
     "server_radius": {
         "uses": "computer, client, radius, R",
-        "notes": "AA, Advanced Authorization method, RADIUS server"
+        "notes": "AA, Advanced Authentication method, RADIUS server"
     },
     "radius_protected": {
         "uses": "server, secure, computer, dial, checkmark",
@@ -1862,7 +1862,7 @@
     },
     "flex_OTP": {
         "uses": "one-time, password, many, various",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "multi_paths": {
         "uses": "arrows, path, manys, path, many",
@@ -2293,7 +2293,7 @@
         "notes": ""
     },
     "enhanced_bg_auth": {
-        "uses": "eba, certificate, background, authorization",
+        "uses": "eba, certificate, background, Authentication",
         "notes": ""
     },
     "condition": {
@@ -2326,27 +2326,27 @@
     },
     "NEMID": {
         "uses": "nemid, ID, system, Denmark, key",
-        "notes": "AA, Advanced Authorization method, Denmark National ID"
+        "notes": "AA, Advanced Authentication method, Denmark National ID"
     },
     "NEMID_Denmark": {
         "uses": "nemid, ID, system, Denmark, flag",
-        "notes": "AA, Advanced Authorization method, Denmark National ID"
+        "notes": "AA, Advanced Authentication method, Denmark National ID"
     },
     "HANIS_SouthAfrica": {
         "uses": "hanis, ID, system, South Africa, flag",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "HANIS_fingerprint": {
         "uses": "hanis, ID, system, South Africa, fingerprint, flag",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "HANIS_face": {
         "uses": "hanis, ID, system, South Africa, face, facial, recognition, flag, user, target",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "HANIS_ID_passport": {
         "uses": "hanis, identity, credentials, system, South Africa, passport, flag, user",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "ID_passport": {
         "uses": "identity, credentials, system, passport, user",
@@ -2362,7 +2362,7 @@
     },
     "out_of_band": {
         "uses": "reroute, checkmark, arrow, flow",
-        "notes": "AA, Advanced Authorization method"
+        "notes": "AA, Advanced Authentication method"
     },
     "tenant": {
         "uses": "tenant, user, house, onboarding",
@@ -3098,7 +3098,7 @@
     },
     "radius_client": {
         "uses": "advanced authentication, radius, client, network, monitor",
-        "notes": "AA, Advanced Authorization method, RADIUS client"    },
+        "notes": "AA, Advanced Authentication method, RADIUS client"    },
     "notify_template": {
         "uses": "idm, template, notification, messages",
         "notes": ""
@@ -3356,7 +3356,7 @@
         "notes": ""
     },
     "agent_risk": {
-        "uses": "risk, scale, measurement, agent, service, process, background",
+        "uses": "risk, scale, measurement, agent, service, process, balance",
         "notes": ""
     },
     "agent_comment": {
@@ -3368,7 +3368,7 @@
         "notes": ""
     },
     "measure_1": {
-        "uses": "scale, weight, risk, measurement",
+        "uses": "scale, weight, risk, measurement, balance",
         "notes": ""
     },
     "measure_2": {

@@ -67,19 +67,11 @@ export class AppComponent implements OnInit, OnDestroy {
             .pipe(
                 map(([icons, search]) => {
                     if (search) {
-                        let combined_filtered_array = []
-                        let filter_by_name= icons.filter((icon: IconInfo) => {
-                            return icon.name.indexOf(search) > -1; 
-                        });
-                        let filter_by_uses= icons.filter((icon: IconInfo) => {
-
-                            return icon.uses.indexOf(search) > -1;
-                        });
-                        combined_filtered_array.push(...filter_by_name)
-                        combined_filtered_array.push(...filter_by_uses)
-                        combined_filtered_array = [...new Set(combined_filtered_array)]
-                        
-                        return combined_filtered_array 
+                        return icons.filter((icon: IconInfo) =>
+                            icon.name.indexOf(search) > -1 ||
+                            icon.uses.indexOf(search) > -1 ||
+                            icon.notes.indexOf(search) > -1
+                        );
                     }
 
                     return icons;
